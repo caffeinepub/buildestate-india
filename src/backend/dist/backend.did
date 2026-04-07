@@ -1,0 +1,43 @@
+type Testimonial = 
+ record {
+   comment: text;
+   id: nat;
+   location: text;
+   name: text;
+   project: text;
+   rating: nat;
+ };
+type Project = 
+ record {
+   amenities: vec text;
+   areaRangeSqft: text;
+   availableUnits: nat;
+   city: text;
+   description: text;
+   featured: bool;
+   id: nat;
+   images: vec text;
+   location: text;
+   name: text;
+   possessionDate: text;
+   priceRangeMax: nat;
+   priceRangeMin: nat;
+   propertyType: text;
+   reraNumber: text;
+   status: text;
+   totalUnits: nat;
+ };
+type CompanyStats = 
+ record {
+   citiesPresent: nat;
+   happyFamilies: nat;
+   projectsCompleted: nat;
+   yearsInBusiness: nat;
+ };
+service : {
+  getCompanyStats: () -> (CompanyStats) query;
+  getFeaturedProjects: () -> (vec Project) query;
+  getProjectById: (id: nat) -> (opt Project) query;
+  getProjects: () -> (vec Project) query;
+  getTestimonials: () -> (vec Testimonial) query;
+}

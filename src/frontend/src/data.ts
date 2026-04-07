@@ -1,0 +1,346 @@
+import type { CompanyStats, Project, Testimonial } from "./types";
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    name: "Prestige Skyline Residences",
+    location: "Bandra West",
+    city: "Mumbai",
+    propertyType: "Luxury Apartments",
+    priceRangeMin: 180,
+    priceRangeMax: 420,
+    totalUnits: 240,
+    availableUnits: 48,
+    areaRangeSqft: "850 – 2,400 sq.ft",
+    possessionDate: "December 2026",
+    reraNumber: "P51800046821",
+    status: "Under Construction",
+    description:
+      "An iconic residential tower offering panoramic sea views, world-class amenities, and meticulously designed living spaces in the heart of Bandra West. Experience elevated living redefined.",
+    amenities: [
+      "Rooftop Infinity Pool",
+      "Club House",
+      "24/7 Concierge",
+      "Gym & Spa",
+      "Children's Play Area",
+      "Landscaped Gardens",
+      "Smart Home Automation",
+      "EV Charging",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj1a/800/500",
+      "https://picsum.photos/seed/proj1b/800/500",
+      "https://picsum.photos/seed/proj1c/800/500",
+    ],
+    featured: true,
+  },
+  {
+    id: 2,
+    name: "Sobha Verdant Villas",
+    location: "Sarjapur Road",
+    city: "Bangalore",
+    propertyType: "Independent Villas",
+    priceRangeMin: 320,
+    priceRangeMax: 680,
+    totalUnits: 96,
+    availableUnits: 22,
+    areaRangeSqft: "2,200 – 4,500 sq.ft",
+    possessionDate: "June 2026",
+    reraNumber: "PRM/KA/RERA/1251/309/PR/280124/006742",
+    status: "Ready to Move",
+    description:
+      "Ultra-premium villa community with private gardens, dedicated parking, and resort-style living. Each villa is a masterpiece of contemporary architecture amidst lush greenery.",
+    amenities: [
+      "Private Swimming Pool",
+      "Landscaped Garden",
+      "Home Theatre Room",
+      "Modular Kitchen",
+      "Solar Panels",
+      "CCTV Surveillance",
+      "Clubhouse Access",
+      "Meditation Pavilion",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj2a/800/500",
+      "https://picsum.photos/seed/proj2b/800/500",
+      "https://picsum.photos/seed/proj2c/800/500",
+    ],
+    featured: true,
+  },
+  {
+    id: 3,
+    name: "DLF The Camellias Heights",
+    location: "Sector 54",
+    city: "Gurugram",
+    propertyType: "Penthouse & Apartments",
+    priceRangeMin: 250,
+    priceRangeMax: 900,
+    totalUnits: 180,
+    availableUnits: 35,
+    areaRangeSqft: "1,400 – 6,800 sq.ft",
+    possessionDate: "March 2027",
+    reraNumber: "HRERA-PKL-GGM-2023-0198",
+    status: "Under Construction",
+    description:
+      "Redefining Delhi NCR's skyline with ultra-luxury residences featuring double-height ceilings, private terraces, and exclusive access to Delhi Golf Course views.",
+    amenities: [
+      "Indoor Tennis Court",
+      "Business Lounge",
+      "Wine Cellar",
+      "Private Cinema",
+      "Squash Court",
+      "Banquet Hall",
+      "Yoga Deck",
+      "Concierge Services",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj3a/800/500",
+      "https://picsum.photos/seed/proj3b/800/500",
+      "https://picsum.photos/seed/proj3c/800/500",
+    ],
+    featured: true,
+  },
+  {
+    id: 4,
+    name: "Godrej Emerald Gardens",
+    location: "Hinjewadi Phase 2",
+    city: "Pune",
+    propertyType: "2 & 3 BHK Apartments",
+    priceRangeMin: 85,
+    priceRangeMax: 165,
+    totalUnits: 560,
+    availableUnits: 124,
+    areaRangeSqft: "680 – 1,350 sq.ft",
+    possessionDate: "September 2025",
+    reraNumber: "P52100035721",
+    status: "Ready to Move",
+    description:
+      "A thoughtfully crafted residential community nestled among emerald gardens. Perfect for working professionals in Hinjewadi IT hub, offering smart homes with premium amenities.",
+    amenities: [
+      "Swimming Pool",
+      "Basketball Court",
+      "Library",
+      "Jogging Track",
+      "Community Garden",
+      "Co-working Space",
+      "Power Backup",
+      "Security",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj4a/800/500",
+      "https://picsum.photos/seed/proj4b/800/500",
+      "https://picsum.photos/seed/proj4c/800/500",
+    ],
+    featured: true,
+  },
+  {
+    id: 5,
+    name: "Phoenix Palladium Suites",
+    location: "Lower Parel",
+    city: "Mumbai",
+    propertyType: "Studio & 1 BHK",
+    priceRangeMin: 120,
+    priceRangeMax: 240,
+    totalUnits: 320,
+    availableUnits: 67,
+    areaRangeSqft: "420 – 720 sq.ft",
+    possessionDate: "December 2025",
+    reraNumber: "P51800047933",
+    status: "Ready to Move",
+    description:
+      "Premium compact residences in the heart of Mumbai's business and entertainment district. Designed for the urban professional who demands style, connectivity, and convenience.",
+    amenities: [
+      "Sky Lounge",
+      "Rooftop Terrace",
+      "Business Centre",
+      "Laundry Services",
+      "Café & Deli",
+      "Gym",
+      "24/7 Security",
+      "Valet Parking",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj5a/800/500",
+      "https://picsum.photos/seed/proj5b/800/500",
+      "https://picsum.photos/seed/proj5c/800/500",
+    ],
+    featured: false,
+  },
+  {
+    id: 6,
+    name: "Brigade Lakefront Paradise",
+    location: "Whitefield",
+    city: "Bangalore",
+    propertyType: "3 & 4 BHK Apartments",
+    priceRangeMin: 140,
+    priceRangeMax: 310,
+    totalUnits: 420,
+    availableUnits: 88,
+    areaRangeSqft: "1,100 – 2,800 sq.ft",
+    possessionDate: "July 2027",
+    reraNumber: "PRM/KA/RERA/1251/446/PR/200124/007811",
+    status: "Under Construction",
+    description:
+      "Lakefront living with stunning water views, curated interiors, and an integrated township experience. A sanctuary of peace within the pulsating tech corridor of Whitefield.",
+    amenities: [
+      "Lake View Decks",
+      "Fishing Pier",
+      "Amphitheatre",
+      "Skating Rink",
+      "Dog Park",
+      "Organic Garden",
+      "Spa & Wellness",
+      "Multiplex Access",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj6a/800/500",
+      "https://picsum.photos/seed/proj6b/800/500",
+      "https://picsum.photos/seed/proj6c/800/500",
+    ],
+    featured: false,
+  },
+  {
+    id: 7,
+    name: "Mahindra Luminar Residences",
+    location: "Gachibowli",
+    city: "Hyderabad",
+    propertyType: "2 & 3 BHK Apartments",
+    priceRangeMin: 95,
+    priceRangeMax: 195,
+    totalUnits: 480,
+    availableUnits: 156,
+    areaRangeSqft: "780 – 1,650 sq.ft",
+    possessionDate: "October 2026",
+    reraNumber: "P02400008021",
+    status: "Under Construction",
+    description:
+      "Modern residences in Hyderabad's fastest-growing IT hub. Luminar combines intelligent design with nature-inspired landscaping for a balanced, enriching lifestyle.",
+    amenities: [
+      "Olympic Pool",
+      "Cricket Pitch",
+      "Badminton Courts",
+      "Aerobics Studio",
+      "Senior Citizens Garden",
+      "Reading Nook",
+      "EV Charging",
+      "Solar Water Heater",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj7a/800/500",
+      "https://picsum.photos/seed/proj7b/800/500",
+      "https://picsum.photos/seed/proj7c/800/500",
+    ],
+    featured: false,
+  },
+  {
+    id: 8,
+    name: "Tata New Haven Bliss",
+    location: "New Town Action Area",
+    city: "Kolkata",
+    propertyType: "Affordable 2 BHK",
+    priceRangeMin: 45,
+    priceRangeMax: 90,
+    totalUnits: 800,
+    availableUnits: 310,
+    areaRangeSqft: "560 – 980 sq.ft",
+    possessionDate: "June 2025",
+    reraNumber: "HIRA/P/NOR/2023/000987",
+    status: "Ready to Move",
+    description:
+      "Quality homes designed for the aspirational middle-class family. Tata New Haven Bliss offers trusted construction quality, essential amenities, and excellent value for money.",
+    amenities: [
+      "Community Hall",
+      "Children's Park",
+      "Covered Parking",
+      "Gym",
+      "Garden",
+      "Power Backup",
+      "Security Cabin",
+      "Water Harvesting",
+    ],
+    images: [
+      "https://picsum.photos/seed/proj8a/800/500",
+      "https://picsum.photos/seed/proj8b/800/500",
+      "https://picsum.photos/seed/proj8c/800/500",
+    ],
+    featured: false,
+  },
+];
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 1,
+    name: "Rajesh Mehta",
+    location: "Mumbai",
+    project: "Prestige Skyline Residences",
+    rating: 5,
+    comment:
+      "BuildEstate India made our dream home a reality. The entire process from site visits to registration was seamless. The team's transparency and professionalism sets them apart from every other broker I've dealt with.",
+  },
+  {
+    id: 2,
+    name: "Priya Krishnamurthy",
+    location: "Bangalore",
+    project: "Sobha Verdant Villas",
+    rating: 5,
+    comment:
+      "We were nervous about investing such a large sum, but the team walked us through every detail — RERA documentation, legal clearances, payment schedules. Couldn't have asked for better guidance.",
+  },
+  {
+    id: 3,
+    name: "Vikram & Sunita Sharma",
+    location: "Gurugram",
+    project: "DLF The Camellias Heights",
+    rating: 5,
+    comment:
+      "The WhatsApp support is fantastic! I could get answers to my queries at any hour. The penthouse is everything we imagined and more. BuildEstate truly understands luxury living.",
+  },
+  {
+    id: 4,
+    name: "Ananya Iyer",
+    location: "Pune",
+    project: "Godrej Emerald Gardens",
+    rating: 4,
+    comment:
+      "First-time homebuyer and the experience was less daunting thanks to the team. They explained all the clauses in the agreement patiently. Very happy with my 3 BHK purchase!",
+  },
+  {
+    id: 5,
+    name: "Suresh Nair",
+    location: "Hyderabad",
+    project: "Mahindra Luminar Residences",
+    rating: 5,
+    comment:
+      "Prompt response, honest advice, and no hidden charges — rare qualities in real estate. The site visits were well-organized and the team knew every technical detail of the project.",
+  },
+  {
+    id: 6,
+    name: "Deepika Agarwal",
+    location: "Kolkata",
+    project: "Tata New Haven Bliss",
+    rating: 4,
+    comment:
+      "Great value and trustworthy brand. The handover documentation was immaculate. BuildEstate India ensured the Tata quality promise was delivered to the last detail.",
+  },
+];
+
+export const companyStats: CompanyStats = {
+  projectsCompleted: 142,
+  yearsInBusiness: 25,
+  happyFamilies: 8500,
+  citiesPresent: 8,
+};
+
+export const formatPrice = (lakhs: number): string => {
+  if (lakhs >= 100) {
+    const crores = lakhs / 100;
+    return crores % 1 === 0 ? `₹${crores} Cr` : `₹${crores.toFixed(2)} Cr`;
+  }
+  return `₹${lakhs} L`;
+};
+
+export const WHATSAPP_NUMBER = "919876543210";
+export const WHATSAPP_BASE = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+export const getWhatsAppLink = (message: string): string =>
+  `${WHATSAPP_BASE}?text=${encodeURIComponent(message)}`;

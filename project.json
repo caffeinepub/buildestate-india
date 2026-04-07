@@ -1,0 +1,27 @@
+{
+  "overview": "A premium Indian real estate showcase website with project gallery, WhatsApp contact buttons, SEO optimization, and demo content for builders. Features 6-8 sample projects, project detail pages, floating WhatsApp CTA, and full mobile responsiveness.",
+  "features": [
+    "Hero banner with WhatsApp CTA",
+    "Project gallery grid with 6-8 sample listings",
+    "Project detail pages with image carousel",
+    "Floating WhatsApp button on all pages",
+    "SEO meta tags and Open Graph support",
+    "Sticky navigation with mobile hamburger menu",
+    "Enquiry form linking to WhatsApp",
+    "Company testimonials and credentials section",
+    "Footer with quick links and contact info",
+    "Placeholder images and Indian builder demo content"
+  ],
+  "category": "real-estate",
+  "tags": [
+    "real-estate",
+    "india",
+    "builder",
+    "gallery",
+    "whatsapp",
+    "seo",
+    "landing-page",
+    "showcase"
+  ],
+  "last_updated": "2026-04-07T17:23:18.490Z"
+}
